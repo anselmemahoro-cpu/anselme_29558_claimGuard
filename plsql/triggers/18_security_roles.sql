@@ -38,10 +38,10 @@ GRANT SELECT  ON vw_claim_report     TO role_finance;
 GRANT SELECT  ON audit_log           TO role_auditor;
 GRANT SELECT  ON holidays            TO role_auditor;
 
--- 2. TWO TEST USERS (lab convention: password = user name; never do this on a real system)
-CREATE USER officer1 IDENTIFIED BY officer1
+-- 2. TWO TEST USERS (replace <your_password> before running)
+CREATE USER officer1 IDENTIFIED BY <your_password>
   DEFAULT TABLESPACE claim_data TEMPORARY TABLESPACE claim_temp QUOTA 0 ON claim_data;
-CREATE USER auditor1 IDENTIFIED BY auditor1
+CREATE USER auditor1 IDENTIFIED BY <your_password>
   DEFAULT TABLESPACE claim_data TEMPORARY TABLESPACE claim_temp QUOTA 0 ON claim_data;
 GRANT CREATE SESSION TO officer1;
 GRANT CREATE SESSION TO auditor1;

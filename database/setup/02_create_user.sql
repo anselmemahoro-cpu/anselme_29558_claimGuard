@@ -11,8 +11,8 @@
 ALTER SESSION SET CONTAINER = wed_29558_anselme_claim_db;
 SHOW CON_NAME;
 
--- Lab-only convention: password = first name (never do this on a real system)
-CREATE USER anselme_admin IDENTIFIED BY anselme;
+-- Replace <your_password> with your own password before running.
+CREATE USER anselme_admin IDENTIFIED BY <your_password>;
 
 GRANT DBA TO anselme_admin;
 
