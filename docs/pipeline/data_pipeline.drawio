@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="Ss3UA_bBHNCiaO3_pvtQ">
+    <mxGraphModel dx="719" dy="558" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="N88B6wKJsoIv9m6E39Dn-4" edge="1" parent="1" source="N88B6wKJsoIv9m6E39Dn-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="N88B6wKJsoIv9m6E39Dn-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N88B6wKJsoIv9m6E39Dn-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;b&gt;&lt;i&gt;&lt;u&gt;1.Data source&lt;/u&gt;&lt;/i&gt;&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;i&gt;&lt;u&gt;&lt;br&gt;&lt;/u&gt;&lt;/i&gt;&lt;/b&gt;&lt;div&gt;&lt;i style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215));&quot;&gt;Mendeley CSV&amp;nbsp;&lt;/i&gt;&lt;div&gt;&lt;i style=&quot;&quot;&gt;CC BY 4.0, 1,000 ROWS&lt;br&gt;&lt;/i&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="130" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="N88B6wKJsoIv9m6E39Dn-6" edge="1" parent="1" source="N88B6wKJsoIv9m6E39Dn-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="N88B6wKJsoIv9m6E39Dn-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N88B6wKJsoIv9m6E39Dn-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;b&gt;&lt;u&gt;2. Quality, design&lt;/u&gt;&lt;/b&gt;&lt;div&gt;Issues, 3NF&lt;b&gt;&lt;u&gt;&lt;/u&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;ERD, dictionary&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="130" x="210" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="N88B6wKJsoIv9m6E39Dn-8" edge="1" parent="1" source="N88B6wKJsoIv9m6E39Dn-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="N88B6wKJsoIv9m6E39Dn-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N88B6wKJsoIv9m6E39Dn-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;b&gt;&lt;u&gt;3. Database&lt;/u&gt;&lt;/b&gt;&lt;div&gt;My PDB, admin&lt;b&gt;&lt;u&gt;&lt;/u&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;3 tablespaces&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="130" x="380" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="N88B6wKJsoIv9m6E39Dn-12" edge="1" parent="1" source="N88B6wKJsoIv9m6E39Dn-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="N88B6wKJsoIv9m6E39Dn-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N88B6wKJsoIv9m6E39Dn-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;b&gt;&lt;u&gt;4. Loading&lt;/u&gt;&lt;/b&gt;&lt;div&gt;Staging, cleaning&lt;b&gt;&lt;u&gt;&lt;/u&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;into tables&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="130" x="550" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="N88B6wKJsoIv9m6E39Dn-14" edge="1" parent="1" source="N88B6wKJsoIv9m6E39Dn-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="N88B6wKJsoIv9m6E39Dn-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N88B6wKJsoIv9m6E39Dn-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;b&gt;&lt;u&gt;5. Business logic&lt;/u&gt;&lt;/b&gt;&lt;div&gt;Procedures, package&lt;/div&gt;&lt;div&gt;window functions&lt;span style=&quot;font-weight: bold;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/span&gt;&lt;div&gt;&lt;b&gt;&lt;u&gt;&lt;br&gt;&lt;/u&gt;&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="130" x="550" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="N88B6wKJsoIv9m6E39Dn-16" edge="1" parent="1" source="N88B6wKJsoIv9m6E39Dn-13" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="N88B6wKJsoIv9m6E39Dn-15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N88B6wKJsoIv9m6E39Dn-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;b&gt;&lt;u&gt;6. Rules, audit&lt;/u&gt;&lt;/b&gt;&lt;div&gt;Triggers allow/den&lt;b&gt;&lt;u&gt;&lt;/u&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;audit lo&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="130" x="380" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="N88B6wKJsoIv9m6E39Dn-18" edge="1" parent="1" source="N88B6wKJsoIv9m6E39Dn-15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="N88B6wKJsoIv9m6E39Dn-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N88B6wKJsoIv9m6E39Dn-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;b&gt;&lt;u&gt;7. Flask app&lt;/u&gt;&lt;/b&gt;&lt;div&gt;View, procedure&lt;b&gt;&lt;u&gt;&lt;/u&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;audit log&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="130" x="210" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="N88B6wKJsoIv9m6E39Dn-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;b&gt;&lt;u&gt;8. Final results&lt;/u&gt;&lt;/b&gt;&lt;div&gt;Dashboard, claims&lt;b&gt;&lt;u&gt;&lt;/u&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;audit report&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="130" x="32" y="200" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
